@@ -15,6 +15,7 @@ pydantic==2.13.4
 # --- EVALS ---
 ragas
 openai
+deepeval
 # sentence-transformers  # notebook + RAGAS eval embeddings only (not used for retrieval in app.py)
 
 # --- OBSERVABILITY ---
